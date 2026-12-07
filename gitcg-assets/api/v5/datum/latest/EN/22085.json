@@ -1,0 +1,1 @@
+{"success":true,"id":22085,"name":"Overflow","englishName":"Overflow","type":"GCG_SKILL_TAG_E","rawDescription":"Deals $[D__KEY__DAMAGE] $[D__KEY__ELEMENT].","description":"Deals 1 Hydro DMG.","playCost":[],"targetList":[],"hidden":true,"keyMap":{"D__KEY__ELEMENT":"GCG_ELEMENT_HYDRO","D__KEY__DAMAGE":1},"icon":"MonsterSkill_S_EffigyWater_01","iconHash":"4123203769072599060"}

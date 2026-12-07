@@ -1,0 +1,1 @@
+{"success":true,"id":15132,"name":"勠心拳","englishName":"Heartstopper Strike","type":"GCG_SKILL_TAG_E","rawDescription":"$[K53]：<color=#FFFFFFFF>$[S15135]</color>","description":"准备技能：勠心拳·蓄力","playCost":[{"type":"GCG_COST_DICE_ANEMO","count":3}],"targetList":[],"hidden":false,"keyMap":{},"icon":"Skill_S_Heizo_01","iconHash":"18229447247188360409"}

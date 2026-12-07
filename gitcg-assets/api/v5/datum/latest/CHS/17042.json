@@ -1,0 +1,1 @@
+{"success":true,"id":17042,"name":"云台团团降芦菔","englishName":"Raphanus Sky Cluster","type":"GCG_SKILL_TAG_E","rawDescription":"召唤<color=#FFFFFFFF>$[C117041]</color>。","description":"召唤月桂·抛掷型。","playCost":[{"type":"GCG_COST_DICE_DENDRO","count":3}],"targetList":[],"hidden":false,"keyMap":{},"icon":"Skill_S_Yaoyao_01","iconHash":"3075437415952126295"}

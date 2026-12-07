@@ -1,0 +1,1 @@
+{"success":true,"id":24042,"name":"Misty Call","englishName":"Misty Call","type":"GCG_SKILL_TAG_E","rawDescription":"Summons 1 <color=#FFFFFFFF>$[C124041]</color>.","description":"Summons 1 Electro Cicin.","playCost":[{"type":"GCG_COST_DICE_ELECTRO","count":3}],"targetList":[],"hidden":false,"keyMap":{},"icon":"MonsterSkill_S_FatuusSummoner_01","iconHash":"12257954990389515764"}

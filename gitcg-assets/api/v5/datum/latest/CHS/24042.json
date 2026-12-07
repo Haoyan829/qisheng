@@ -1,0 +1,1 @@
+{"success":true,"id":24042,"name":"雾虚之召","englishName":"Misty Call","type":"GCG_SKILL_TAG_E","rawDescription":"召唤<color=#FFFFFFFF>$[C124041]</color>。","description":"召唤雷萤。","playCost":[{"type":"GCG_COST_DICE_ELECTRO","count":3}],"targetList":[],"hidden":false,"keyMap":{},"icon":"MonsterSkill_S_FatuusSummoner_01","iconHash":"12257954990389515764"}

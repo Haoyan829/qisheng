@@ -1,0 +1,1 @@
+{"success":true,"id":15175,"name":"苍噬","englishName":"Azure Devour","type":"GCG_SKILL_TAG_A","rawDescription":"造成$[D__KEY__DAMAGE]点$[D__KEY__ELEMENT]。","description":"造成2点物理伤害。","playCost":[],"targetList":[],"hidden":true,"keyMap":{"D__KEY__ELEMENT":"GCG_ELEMENT_PHYSIC","D__KEY__DAMAGE_1":2,"D__KEY__DAMAGE":2},"icon":"Skill_A_04","iconHash":"5805647003315671574"}

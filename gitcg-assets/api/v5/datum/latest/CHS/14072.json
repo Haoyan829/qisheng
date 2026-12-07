@@ -1,0 +1,1 @@
+{"success":true,"id":14072,"name":"神变·恶曜开眼","englishName":"Transcendence: Baleful Omen","type":"GCG_SKILL_TAG_E","rawDescription":"召唤<color=#FFFFFFFF>$[C114071]</color>。","description":"召唤雷罚恶曜之眼。","playCost":[{"type":"GCG_COST_DICE_ELECTRO","count":3}],"targetList":[],"hidden":false,"keyMap":{},"icon":"Skill_S_Shougun_01","iconHash":"16853262664677415749"}

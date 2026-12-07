@@ -1,0 +1,1 @@
+{"success":true,"id":25012,"name":"孤风刀势","englishName":"Blustering Blade","type":"GCG_SKILL_TAG_E","rawDescription":"召唤<color=#FFFFFFFF>$[C125011]</color>。","description":"召唤剑影·孤风。","playCost":[{"type":"GCG_COST_DICE_ANEMO","count":3}],"targetList":[],"hidden":false,"keyMap":{},"icon":"MonsterSkill_S_Ningyo_01","iconHash":"1195330834910186194"}

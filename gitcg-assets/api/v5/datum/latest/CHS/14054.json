@@ -1,0 +1,1 @@
+{"success":true,"id":14054,"name":"踏潮","englishName":"Wavestrider","type":"GCG_SKILL_TAG_E","rawDescription":"（需准备1个行动轮）\\n造成$[D__KEY__DAMAGE]点$[D__KEY__ELEMENT]。","description":"（需准备1个行动轮）\n造成3点雷元素伤害。","playCost":[],"targetList":[],"hidden":true,"keyMap":{"D__KEY__ELEMENT":"GCG_ELEMENT_ELECTRO","D__KEY__DAMAGE":3},"icon":"Skill_S_Beidou_01","iconHash":"15141332715874505369"}

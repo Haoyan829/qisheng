@@ -1,0 +1,1 @@
+{"success":true,"id":16042,"name":"创生法·拟造阳华","englishName":"Abiogenesis: Solar Isotoma","type":"GCG_SKILL_TAG_E","rawDescription":"召唤<color=#FFFFFFFF>$[C116041]</color>。","description":"召唤阳华。","playCost":[{"type":"GCG_COST_DICE_GEO","count":3}],"targetList":[],"hidden":false,"keyMap":{},"icon":"Skill_S_Albedo_01","iconHash":"15433122184758706126"}

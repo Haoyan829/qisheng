@@ -1,0 +1,1 @@
+{"success":true,"id":12013,"name":"闪耀奇迹♪","englishName":"Shining Miracle♪","type":"GCG_SKILL_TAG_Q","rawDescription":"治疗所有我方角色4点。","description":"治疗所有我方角色4点。","playCost":[{"type":"GCG_COST_DICE_HYDRO","count":3},{"type":"GCG_COST_ENERGY","count":3}],"targetList":[],"hidden":false,"keyMap":{},"icon":"Skill_E_Barbara_01_HD","iconHash":"16359818668395940832"}

@@ -1,0 +1,1 @@
+{"success":true,"id":11082,"name":"仙法·寒病鬼差","englishName":"Adeptus Art: Herald of Frost","type":"GCG_SKILL_TAG_E","rawDescription":"召唤<color=#FFFFFFFF>$[C111081]</color>。","description":"召唤寒病鬼差。","playCost":[{"type":"GCG_COST_DICE_CRYO","count":3}],"targetList":[],"hidden":false,"keyMap":{},"icon":"Skill_S_Qiqi_01","iconHash":"6148151924580648348"}

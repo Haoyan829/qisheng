@@ -1,0 +1,1 @@
+{"success":true,"id":24024,"name":"雷霆探知","englishName":"Lightning Probe","type":"GCG_SKILL_TAG_PASSIVE","rawDescription":"【被动】战斗开始时，在敌方场上生成<color=#FFFFFFFF>$[C124021]</color>。","description":"【被动】战斗开始时，在敌方场上生成雷霆探针。","playCost":[],"targetList":[],"hidden":false,"keyMap":{},"icon":"MonsterSkill_S_Raijin_01","iconHash":"4970949523148287745"}

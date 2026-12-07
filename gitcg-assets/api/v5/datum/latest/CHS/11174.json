@@ -1,0 +1,1 @@
+{"success":true,"id":11174,"name":"速射牵制","englishName":"Suppressive Barrage","type":"GCG_SKILL_TAG_PASSIVE","rawDescription":"【被动】<color=#FFFFFFFF>自身使用技能后：</color>下次我方造成的$[K100]+1。（每回合2次）","description":"【被动】自身使用技能后：下次我方造成的物理伤害+1。（每回合2次）","playCost":[],"targetList":[],"hidden":false,"keyMap":{},"icon":"Skill_S_Mika_02","iconHash":"17609094905044011468"}

@@ -1,0 +1,1 @@
+{"success":true,"id":13165,"name":"Charmed Cloudstrider","englishName":"Charmed Cloudstrider","type":"GCG_SKILL_TAG_A","rawDescription":"Deals $[D__KEY__DAMAGE] $[D__KEY__ELEMENT].","description":"Deals D__KEY__DAMAGE Physical DMG.","playCost":[],"targetList":[],"hidden":true,"keyMap":{"D__KEY__ELEMENT":"GCG_ELEMENT_PHYSIC"},"icon":"Skill_A_04","iconHash":"5805647003315671574"}

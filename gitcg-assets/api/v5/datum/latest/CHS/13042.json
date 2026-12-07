@@ -1,0 +1,1 @@
+{"success":true,"id":13042,"name":"爆弹玩偶","englishName":"Explosive Puppet","type":"GCG_SKILL_TAG_E","rawDescription":"召唤<color=#FFFFFFFF>$[C113041]</color>。","description":"召唤兔兔伯爵。","playCost":[{"type":"GCG_COST_DICE_PYRO","count":3}],"targetList":[],"hidden":false,"keyMap":{},"icon":"Skill_S_Ambor_01","iconHash":"7471511897735271863"}
