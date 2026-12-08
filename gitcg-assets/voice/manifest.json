@@ -1,0 +1,526 @@
+{
+ "version": 1,
+ "characters": {
+  "神里绫人": {
+   "card": [
+    "VO_Card/VO_ayato/vo_card_ayato_inGame_easy_01.mp3"
+   ],
+   "skill": [
+    "VO_gameplay/VO_ayato/vo_ayato_battle_skill1_04.mp3"
+   ]
+  },
+  "重云": {
+   "card": [
+    "VO_Card/VO_chongyun/vo_card_chongyun_inGame_hard_04.mp3"
+   ],
+   "attack": [
+    "VO_gameplay/VO_chongyun/vo_chongyun_battle_attackHeavy_03.mp3"
+   ],
+   "die": [
+    "VO_gameplay/VO_chongyun/vo_chongyun_life_die_01.mp3"
+   ]
+  },
+  "柯莱": {
+   "card": [
+    "VO_Card/VO_collei/vo_card_collei_event_invite_leave_01.mp3"
+   ]
+  },
+  "迪奥娜": {
+   "card": [
+    "VO_Card/VO_diona/vo_card_diona_freetalk_01.mp3",
+    "VO_Card/VO_diona/vo_card_diona_inGame_easy_04.mp3",
+    "VO_Card/VO_diona/vo_card_diona_invite_hard_03.mp3"
+   ]
+  },
+  "艾梅莉埃": {
+   "card": [
+    "VO_Card/VO_emilie/vo_card_emilie_invite_hard_01.mp3",
+    "VO_Card/VO_emilie/vo_card_emilie_invite_hard_03.mp3"
+   ]
+  },
+  "爱可菲": {
+   "card": [
+    "VO_Card/VO_escoffier/vo_card_escoffier_invite_hard_01.mp3"
+   ],
+   "burst": [
+    "VO_gameplay/VO_escoffier/vo_escoffier_battle_skill3_02.mp3"
+   ]
+  },
+  "优菈": {
+   "card": [
+    "VO_Card/VO_eula/vo_card_eula_inGame_hard_02.mp3"
+   ],
+   "skill": [
+    "VO_gameplay/VO_eula/vo_eula_battle_skill1_05.mp3"
+   ]
+  },
+  "珐露珊": {
+   "card": [
+    "VO_Card/VO_faruzan/vo_card_faruzan_inGame_easy_04.mp3"
+   ],
+   "die": [
+    "VO_gameplay/VO_faruzan/vo_faruzan_life_die_01.mp3"
+   ]
+  },
+  "甘雨": {
+   "card": [
+    "VO_Card/VO_ganyu/vo_card_ganyu_inGame_hard_01.mp3"
+   ]
+  },
+  "鹿野院平藏": {
+   "card": [
+    "VO_Card/VO_heizou/vo_card_heizou_inGame_easy_04.mp3"
+   ],
+   "attack": [
+    "VO_gameplay/VO_heizou/vo_heizou_battle_attackLight_03.mp3"
+   ]
+  },
+  "卡齐娜": {
+   "card": [
+    "VO_Card/VO_kachina/vo_card_kachina_inGame_easy_01.mp3"
+   ]
+  },
+  "凯亚": {
+   "card": [
+    "VO_Card/VO_kaeya/vo_card_kaeya_inGame_easy_02.mp3"
+   ],
+   "attack": [
+    "VO_gameplay/VO_kaeya/vo_kaeya_battle_attackMid_03.mp3"
+   ]
+  },
+  "枫原万叶": {
+   "card": [
+    "VO_Card/VO_kazuha/vo_card_kazuha_inGame_hard_04.mp3"
+   ],
+   "die": [
+    "VO_gameplay/VO_kazuha/vo_kazuha_life_die_03.mp3"
+   ]
+  },
+  "基尼奇": {
+   "card": [
+    "VO_Card/VO_kinich/vo_card_kinich_invite_hard_01.mp3"
+   ],
+   "burst": [
+    "VO_gameplay/VO_kinich/vo_kinich_battle_skill3_08.mp3"
+   ],
+   "lowhp": [
+    "VO_gameplay/VO_kinich/vo_kinich_life_less30_02.mp3"
+   ]
+  },
+  "可莉": {
+   "card": [
+    "VO_Card/VO_klee/vo_card_klee_endOfGame_fail_01.mp3",
+    "VO_Card/VO_klee/vo_card_klee_inGame_hard_03.mp3"
+   ],
+   "attack": [
+    "VO_gameplay/VO_klee/vo_klee_battle_attackHeavy_02.mp3",
+    "VO_gameplay/VO_klee/vo_klee_battle_attackMid_01.mp3"
+   ],
+   "lowhp": [
+    "VO_gameplay/VO_klee/vo_klee_life_less30_02.mp3"
+   ]
+  },
+  "琳妮特": {
+   "card": [
+    "VO_Card/VO_lynette/vo_card_lynette_inGame_easy_01.mp3"
+   ]
+  },
+  "林尼": {
+   "card": [
+    "VO_Card/VO_lyney/vo_card_lyney_inGame_hard_03.mp3",
+    "VO_Card/VO_lyney/vo_card_lyney_invite_hard_03.mp3"
+   ],
+   "attack": [
+    "VO_gameplay/VO_lyney/vo_lyney_battle_attackHeavy_03.mp3"
+   ]
+  },
+  "玛薇卡": {
+   "card": [
+    "VO_Card/VO_mavuika/vo_card_mavuika_invite_hard_01.mp3"
+   ],
+   "skill": [
+    "VO_gameplay/VO_mavuika/vo_mavuika_battle_skill1_06.mp3",
+    "VO_gameplay/VO_mavuika/vo_mavuika_battle_skill1_normalAtk_06.mp3"
+   ]
+  },
+  "米卡": {
+   "card": [
+    "VO_Card/VO_mika/vo_card_mika_endOfGame_win_01.mp3",
+    "VO_Card/VO_mika/vo_card_mika_invite_easy_01.mp3"
+   ]
+  },
+  "莫娜": {
+   "card": [
+    "VO_Card/VO_mona/vo_card_mona_inGame_hard_04.mp3"
+   ]
+  },
+  "欧洛伦": {
+   "card": [
+    "VO_Card/VO_olorun/vo_card_olorun_inGame_hard_04.mp3"
+   ]
+  },
+  "琴": {
+   "card": [
+    "VO_Card/VO_qin/vo_card_qin_endOfGame_win_01.mp3"
+   ],
+   "attack": [
+    "VO_gameplay/VO_qin/vo_qin_battle_attackLight_02.mp3"
+   ],
+   "lowhp": [
+    "VO_gameplay/VO_qin/vo_qin_life_less30_teammate_01.mp3"
+   ]
+  },
+  "雷泽": {
+   "card": [
+    "VO_Card/VO_razor/vo_card_razor_inGame_hard_01.mp3"
+   ],
+   "attack": [
+    "VO_gameplay/VO_razor/vo_razor_battle_attackLight_05.mp3"
+   ]
+  },
+  "早柚": {
+   "card": [
+    "VO_Card/VO_sayu/vo_card_sayu_invite_hard_02.mp3"
+   ],
+   "skill": [
+    "VO_gameplay/VO_sayu/vo_sayu_battle_skill1_02.mp3",
+    "VO_gameplay/VO_sayu/vo_sayu_battle_skill1_04.mp3"
+   ]
+  },
+  "丝柯克": {
+   "card": [
+    "VO_Card/VO_skirk/vo_card_skirk_inGame_hard_04.mp3"
+   ],
+   "skill": [
+    "VO_gameplay/VO_skirk/vo_skirk_battle_skill1_05.mp3"
+   ]
+  },
+  "砂糖": {
+   "card": [
+    "VO_Card/VO_sucrose/vo_card_sucrose_inGame_easy_04.mp3",
+    "VO_Card/VO_sucrose/vo_card_sucrose_inGame_hard_04.mp3"
+   ],
+   "lowhp": [
+    "VO_gameplay/VO_sucrose/vo_sucrose_life_less30_02.mp3"
+   ]
+  },
+  "达达利亚": {
+   "card": [
+    "VO_Card/VO_tartaglia/vo_card_tartaglia_endOfGame_fail_01.mp3"
+   ]
+  },
+  "魈": {
+   "card": [
+    "VO_Card/VO_xiao/vo_card_xiao_inGame_easy_04.mp3"
+   ]
+  },
+  "希诺宁": {
+   "card": [
+    "VO_Card/VO_xilonen/vo_card_xilonen_inGame_hard_02.mp3"
+   ],
+   "attack": [
+    "VO_gameplay/VO_xilonen/vo_xilonen_battle_attackLight_07.mp3",
+    "VO_gameplay/VO_xilonen/vo_xilonen_battle_attackMid_02.mp3"
+   ]
+  },
+  "八重神子": {
+   "card": [
+    "VO_Card/VO_yaeMiko/vo_card_yaeMiko_inGame_hard_04.mp3"
+   ],
+   "lowhp": [
+    "VO_gameplay/VO_yaeMiko/vo_yaeMiko_life_less30_02.mp3"
+   ]
+  },
+  "瑶瑶": {
+   "card": [
+    "VO_Card/VO_yaoyao/vo_card_yaoyao_invite_hard_01.mp3"
+   ]
+  },
+  "夜兰": {
+   "card": [
+    "VO_Card/VO_yelan/vo_card_yelan_endOfGame_fail_01.mp3"
+   ],
+   "attack": [
+    "VO_gameplay/VO_yelan/vo_yelan_battle_attackMid_03.mp3"
+   ],
+   "skill": [
+    "VO_gameplay/VO_yelan/vo_yelan_battle_skill1_02.mp3"
+   ],
+   "lowhp": [
+    "VO_gameplay/VO_yelan/vo_yelan_life_less30_teammate_01.mp3"
+   ]
+  },
+  "宵宫": {
+   "card": [
+    "VO_Card/VO_yoimiya/vo_card_yoimiya_endOfGame_fail_01.mp3"
+   ],
+   "attack": [
+    "VO_gameplay/VO_yoimiya/vo_yoimiya_battle_attackHeavy_02.mp3"
+   ]
+  },
+  "爱诺": {
+   "attack": [
+    "VO_gameplay/VO_aino/vo_aino_battle_attackMid_03.mp3"
+   ]
+  },
+  "阿贝多": {
+   "burst": [
+    "VO_gameplay/VO_albedo/vo_albedo_battle_skill3_03.mp3"
+   ],
+   "die": [
+    "VO_gameplay/VO_albedo/vo_albedo_life_die_01.mp3"
+   ]
+  },
+  "艾尔海森": {
+   "attack": [
+    "VO_gameplay/VO_alhaitham/vo_alhaitham_battle_attackLight_05.mp3",
+    "VO_gameplay/VO_alhaitham/vo_alhaitham_battle_attackLight_07.mp3"
+   ]
+  },
+  "阿蕾奇诺": {
+   "skill": [
+    "VO_gameplay/VO_arlecchino/vo_arlecchino_battle_skill1_03.mp3"
+   ]
+  },
+  "神里绫华": {
+   "skill": [
+    "VO_gameplay/VO_ayaka/vo_ayaka_battle_skill1_02.mp3"
+   ]
+  },
+  "芭芭拉": {
+   "die": [
+    "VO_gameplay/VO_barbara/vo_barbara_life_die_01.mp3"
+   ]
+  },
+  "北斗": {
+   "attack": [
+    "VO_gameplay/VO_beidou/vo_beidou_battle_attackHeavy_02.mp3"
+   ]
+  },
+  "班尼特": {
+   "skill": [
+    "VO_gameplay/VO_bennett/vo_bennett_battle_skill1_02.mp3",
+    "VO_gameplay/VO_bennett/vo_bennett_battle_skill1_step1_01.mp3",
+    "VO_gameplay/VO_bennett/vo_bennett_battle_skill1_step1_03.mp3"
+   ]
+  },
+  "坎蒂丝": {
+   "lowhp": [
+    "VO_gameplay/VO_candace/vo_candace_life_less30_01.mp3"
+   ]
+  },
+  "恰斯卡": {
+   "attack": [
+    "VO_gameplay/Vo_chasca/vo_chasca_battle_attackLight_01.mp3"
+   ],
+   "lowhp": [
+    "VO_gameplay/Vo_chasca/vo_chasca_life_less30_03.mp3"
+   ]
+  },
+  "克洛琳德": {
+   "skill": [
+    "VO_gameplay/VO_clorinde/vo_clorinde_battle_skill1_03.mp3"
+   ]
+  },
+  "赛诺": {
+   "lowhp": [
+    "VO_gameplay/VO_cyno/vo_cyno_life_less30_teammate_02.mp3"
+   ]
+  },
+  "迪卢克": {
+   "attack": [
+    "VO_gameplay/VO_diluc/vo_diluc_battle_attackHeavy_03.mp3"
+   ]
+  },
+  "杜林": {
+   "attack": [
+    "VO_gameplay/VO_durin/vo_durin_battle_attackLight_03.mp3"
+   ]
+  },
+  "菲米尼": {
+   "attack": [
+    "VO_gameplay/VO_freminet/vo_freminet_battle_attackHeavy_01.mp3"
+   ]
+  },
+  "芙宁娜": {
+   "die": [
+    "VO_gameplay/VO_furina/vo_furina_life_die_01.mp3"
+   ]
+  },
+  "胡桃": {
+   "skill": [
+    "VO_gameplay/VO_hutao/vo_hutao_battle_skill1_01.mp3"
+   ]
+  },
+  "伊法": {
+   "attack": [
+    "VO_gameplay/VO_ifa/vo_ifa_battle_attackMid_03.mp3"
+   ]
+  },
+  "叶洛亚": {
+   "attack": [
+    "VO_gameplay/VO_illuga/vo_illuga_battle_attackHeavy_03.mp3"
+   ]
+  },
+  "荒泷一斗": {
+   "lowhp": [
+    "VO_gameplay/VO_itto/vo_itto_life_less30_teammate_01.mp3"
+   ]
+  },
+  "刻晴": {
+   "attack": [
+    "VO_gameplay/VO_keqing/vo_keqing_battle_attackLight_04.mp3"
+   ],
+   "die": [
+    "VO_gameplay/VO_keqing/vo_keqing_life_die_02.mp3"
+   ]
+  },
+  "珊瑚宫心海": {
+   "lowhp": [
+    "VO_gameplay/VO_kokomi/vo_kokomi_life_less30_02.mp3"
+   ]
+  },
+  "菈乌玛": {
+   "attack": [
+    "VO_gameplay/VO_lauma/vo_lauma_battle_attackMid_01.mp3",
+    "VO_gameplay/VO_lauma/vo_lauma_battle_attackMid_03.mp3"
+   ],
+   "skill": [
+    "VO_gameplay/VO_lauma/vo_lauma_battle_skill1_05.mp3"
+   ],
+   "lowhp": [
+    "VO_gameplay/VO_lauma/vo_lauma_life_less30_01.mp3",
+    "VO_gameplay/VO_lauma/vo_lauma_life_less30_03.mp3"
+   ]
+  },
+  "莱依拉": {
+   "attack": [
+    "VO_gameplay/VO_layla/vo_layla_battle_attackLight_03.mp3"
+   ]
+  },
+  "丽莎": {
+   "skill": [
+    "VO_gameplay/VO_lisa/vo_lisa_battle_skill1_02.mp3"
+   ]
+  },
+  "梦见月瑞希": {
+   "burst": [
+    "VO_gameplay/VO_mizuki/vo_mizuki_battle_skill3_02.mp3"
+   ]
+  },
+  "玛拉妮": {
+   "attack": [
+    "VO_gameplay/VO_mualani/vo_mualani_battle_attackLight_01.mp3"
+   ]
+  },
+  "纳西妲": {
+   "attack": [
+    "VO_gameplay/VO_nahida/vo_nahida_battle_attackHeavy_03.mp3"
+   ],
+   "lowhp": [
+    "VO_gameplay/VO_nahida/vo_nahida_life_less30_teammate_02.mp3"
+   ]
+  },
+  "娜维娅": {
+   "skill": [
+    "VO_gameplay/VO_navia/vo_navia_battle_skill1_06.mp3"
+   ]
+  },
+  "妮露": {
+   "lowhp": [
+    "VO_gameplay/VO_nilou/vo_nilou_life_less30_teammate_02.mp3"
+   ]
+  },
+  "凝光": {
+   "die": [
+    "VO_gameplay/VO_ningguang/vo_ningguang_life_die_01.mp3"
+   ],
+   "lowhp": [
+    "VO_gameplay/VO_ningguang/vo_ningguang_life_less30_03.mp3",
+    "VO_gameplay/VO_ningguang/vo_ningguang_life_less30_teammate_01.mp3"
+   ]
+  },
+  "诺艾尔": {
+   "skill": [
+    "VO_gameplay/VO_noel/vo_noel_battle_skill1_02.mp3"
+   ]
+  },
+  "七七": {
+   "lowhp": [
+    "VO_gameplay/VO_qiqi/vo_qiqi_life_less30_02.mp3"
+   ]
+  },
+  "雷电将军": {
+   "die": [
+    "VO_gameplay/VO_raidenShogun/vo_raidenShogun_life_die_01.mp3"
+   ]
+  },
+  "罗莎莉亚": {
+   "skill": [
+    "VO_gameplay/VO_rosaria/vo_rosaria_battle_skill1_03.mp3"
+   ],
+   "burst": [
+    "VO_gameplay/VO_rosaria/vo_rosaria_battle_skill3_02.mp3"
+   ]
+  },
+  "久岐忍": {
+   "attack": [
+    "VO_gameplay/VO_shinobu/vo_shinobu_battle_attackLight_01.mp3",
+    "VO_gameplay/VO_shinobu/vo_shinobu_battle_attackLight_03.mp3"
+   ],
+   "burst": [
+    "VO_gameplay/VO_shinobu/vo_shinobu_battle_skill3_02.mp3"
+   ]
+  },
+  "托马": {
+   "attack": [
+    "VO_gameplay/VO_thoma/vo_thoma_battle_attackHeavy_03.mp3"
+   ]
+  },
+  "瓦雷莎": {
+   "attack": [
+    "VO_gameplay/VO_varesa/vo_varesa_battle_attackHeavy_mask_set3_AS_02.mp3",
+    "VO_gameplay/VO_varesa/vo_varesa_battle_attackHeavy_set2_FallingAttack_01.mp3",
+    "VO_gameplay/VO_varesa/vo_varesa_battle_attackHeavy_set2_FallingAttack_03.mp3",
+    "VO_gameplay/VO_varesa/vo_varesa_battle_attackHeavy_set3_AS_02.mp3",
+    "VO_gameplay/VO_varesa/vo_varesa_battle_attackLight_06.mp3"
+   ]
+  },
+  "莱欧斯利": {
+   "lowhp": [
+    "VO_gameplay/VO_wriothesley/vo_wriothesley_life_less30_03.mp3"
+   ]
+  },
+  "行秋": {
+   "attack": [
+    "VO_gameplay/VO_xingqiu/vo_xingqiu_battle_attackLight_03.mp3"
+   ],
+   "lowhp": [
+    "VO_gameplay/VO_xingqiu/vo_xingqiu_life_less30_03.mp3"
+   ]
+  },
+  "云堇": {
+   "attack": [
+    "VO_gameplay/VO_yunjin/vo_yunjin_battle_attackLight_01.mp3"
+   ]
+  },
+  "钟离": {
+   "lowhp": [
+    "VO_gameplay/VO_zhongli/vo_zhongli_life_less30_03.mp3"
+   ]
+  },
+  "丘丘水行游侠": {
+   "monster": [
+    "VO_GCG_Monster/VO_GCG_Hili/vo_GCG_monster_Hili_Ice_Range_HitHeavy_01.mp3",
+    "VO_GCG_Monster/VO_GCG_Hili/vo_GCG_monster_Hili_None_01_Range_HitHeavy_02.mp3",
+    "VO_GCG_Monster/VO_GCG_HilistrayWater/vo_GCG_monster_HilistrayWater_SelectOnStage_01.mp3"
+   ]
+  },
+  "黄金王兽": {
+   "monster": [
+    "VO_GCG_Monster/VO_GCG_Planelurker/vo_GCG_monster_Planelurker_ElementalBurst_02.mp3"
+   ]
+  }
+ },
+ "monsters": []
+}
